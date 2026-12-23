@@ -1,6 +1,10 @@
 import mainImage from "../../assets/robot_4k_transparent.png";
 
-const PreCall = () => {
+type PreCallProps = {
+  onStart: (isCalling: boolean) => void;
+};
+
+const PreCall = ({ onStart }: PreCallProps) => {
   return (
     <>
       <div className="precal-agent-wrapper text-center">
@@ -24,7 +28,10 @@ const PreCall = () => {
           5x more efficient than traditional answering services. Save up to 60%
           on support costs. Available 24/7 without the overhead.
         </h4>
-        <button className="buttonName mt-4 py-3 px-6 mb-4 bg-indigo-600 hover:bg-indigo-700 text-white font-medium rounded-lg text-m transition-colors cursor-pointer">
+        <button
+          onClick={() => onStart(true)}
+          className="buttonName mt-4 py-3 px-6 mb-4 bg-indigo-600 hover:bg-indigo-700 text-white font-medium rounded-lg text-m transition-colors cursor-pointer"
+        >
           Start Calling
         </button>
       </div>
