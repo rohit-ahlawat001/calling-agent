@@ -40,7 +40,7 @@ const GlobalSidebar = () => {
           onClick={() => console.log("New chat clicked")}
           className="w-full py-2 px-4 mb-4 bg-indigo-600 hover:bg-indigo-700 text-white font-medium rounded-lg text-sm transition-colors cursor-pointer"
         >
-          + New Chat
+          + New Call
         </button>
 
         <div className="mb-4">
@@ -55,7 +55,7 @@ const GlobalSidebar = () => {
 
         <div className="flex-1 overflow-y-auto">
           <h3 className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2 px-1">
-            Chat History
+            Call History
           </h3>
           <ul className="space-y-1">
             {filteredChats.map((chat) => (
