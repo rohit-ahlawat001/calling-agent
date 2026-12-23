@@ -1,8 +1,8 @@
-import './App.css'
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
-import Login from './components/login'
-import './components/login.css'
-import Dashboard from './pages/dashboard/dashboard'
+import "./App.css";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import Login from "./components/login";
+import "./components/login.css";
+import Dashboard from "./pages/dashboard/dashboard";
 
 function App() {
   return (
@@ -13,7 +13,7 @@ function App() {
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>
-  )
+  );
 }
 
-export default App
+export default App;
