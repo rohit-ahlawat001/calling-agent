@@ -1,5 +1,5 @@
-const chatScreen = () => {
+const ChatScreen = () => {
   return <div>Chat Screen</div>;
 };
 
-export default chatScreen;
+export default ChatScreen;
