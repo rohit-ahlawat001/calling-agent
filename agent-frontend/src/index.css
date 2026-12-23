@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.dashboard-main-wrapper{
+    position: relative;
+}
+/* .dashboard-main-wrapper::before{
+   content: '';
+   position: absolute;
+   background-image: url(./assets/right-shape.png);
+   background-repeat: no-repeat;
+   background-size: 100%;
+
+} */
