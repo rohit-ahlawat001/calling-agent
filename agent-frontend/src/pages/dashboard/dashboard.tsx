@@ -1,10 +1,12 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import Sidebar from "../../pages/dashboard/sidebar";
 import PreCall from "./preCallDashboard";
+import ChatScreen from "./chatScreen";
 
 const Dashboard = () => {
   const navigate = useNavigate();
+  const [isCalling, setIsCalling] = useState(false);
 
   useEffect(() => {
     const isAuth = localStorage.getItem("isAuthenticated");
@@ -18,7 +20,7 @@ const Dashboard = () => {
       <div className="flex">
         <Sidebar />
         <div className="flex-1 p-4 dashboard-main-wrapper">
-          <PreCall />
+          {isCalling ? <ChatScreen /> : <PreCall onStart={setIsCalling} />}
         </div>
       </div>
     </>
