@@ -1,0 +1,12 @@
+1. install virtaul environment and install or active this
+2. Create the main.py file and add the simple get engpoint api with the print statement so that we know that fastapi working
+3. Intall the dependencies or the libraries like:- fastapi and the uvicorn
+4. Run the main.py using uvicorn
+5. Create schem.py and add the pydantic validation in it to test the pydantic validation
+ import the pydantic validation and the file and crate a validation request class
+6. Import the schema pydnatic validation in the main.py
+7. Create the post endpoint which ensure that validation working fine or not
+
+
+
+Questions:- When I have the question asked then why its always generate the wrong ansswers on the basis of the "Do, what, why, which, the, is" if chatbot get these then print the wrong answers
