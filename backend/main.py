@@ -1,7 +1,6 @@
 from fastapi import FastAPI, HTTPException, status
 from pydantic import Field, BaseModel
 from schema import voiceAgent
-from knowledge import retrieve_answer
 from llm import generate_response
 from fastapi.middleware.cors import CORSMiddleware
 
